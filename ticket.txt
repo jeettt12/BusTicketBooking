@@ -1,0 +1,9 @@
+               E TICKET
+Date:12-17-2026			Time:15:20
+Boarding point:Ahmedabad				Destination point:Rajkot
+1. Passenger name:Jeet
+17
+Male
+
+Mobile no.:18047139971315041
+Total Fare:1150
